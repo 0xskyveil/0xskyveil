@@ -122,6 +122,12 @@ My interests revolve around OSINT, data intelligence, vulnerability research, an
   <a href="https://github.com/0xskyveil">
     <img src="https://img.shields.io/badge/GitHub-0xskyveil-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://discord.com/users/1364174925090259004">
+    <img src="https://img.shields.io/badge/CONTACT_ME-5865F2?style=for-the-badge&logo=discord&logoColor=white&label=Contact%20me%20here" />
+  </a>
+  <a href="https://discord.com/users/1364174925090259004">
+    <img src="https://img.shields.io/badge/1364174925090259004-5865F2?style=for-the-badge&logo=discord&logoColor=white&label=Discord%20ID" />
+  </a>
 </p>
 
 <p align="center">
